@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luna Closet</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Glide CSS -->
+    <link
+      rel="stylesheet"
+      href="./node_modules/@glidejs/glide/dist/css/glide.core.min.css"
+    />
+
+    <!-- lightbox css -->
+    <link
+      rel="stylesheet"
+      href="./node_modules/lightbox2/dist/css/lightbox.min.css"
+    />
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="./node_modules/aos/dist/aos.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- JS Libraries Used:
+     1. Glide.js-product carousel
+     2. Lightbox2-lookbook 
+     3. AOS-scroll animation
+     4.GSAP-hero text animation-->
+
+    <header class="site-header">
+      <nav class="navbar">
+        <h1 class="logo">LUNA CLOSET</h1>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#lookbook">Lookbook</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h2 class="hero-title">
+            Soft Style,<br />
+            Everyday Confidence
+          </h2>
+          <p class="hero-text">
+            Discover simple and feminine pieces designed to celebrate the modern
+            woman through timeless silhouettes and premium fabrics.
+          </p>
+          <a href="#collection" class="hero-button">Shop Collection</a>
+        </div>
+      </section>
+
+      <!-- Collection / Glide -->
+      <section id="collection" class="collection" data-aos="fade-up">
+        <div class="section-heading">
+          <p>Essentials</p>
+          <h2>The New Collection</h2>
+        </div>
+
+        <div class="glide">
+          <div class="glide__track" data-glide-el="track">
+            <ul class="glide__slides">
+              <li class="glide__slide product-card">
+                <img src="./images/coat.png" alt="Wool wrap coat" />
+                <h3>Wool Wrap Coat</h3>
+                <p>$380.00</p>
+              </li>
+
+              <li class="glide__slide product-card">
+                <img src="./images/skirt.png" alt="Silk midi skirt" />
+                <h3>Silk Midi Skirt</h3>
+                <p>$220.00</p>
+              </li>
+
+              <li class="glide__slide product-card">
+                <img src="./images/blouse.png" alt="Linen ruffle blouse" />
+                <h3>Linen Ruffle Blouse</h3>
+                <p>$145.00</p>
+              </li>
+
+              <li class="glide__slide product-card">
+                <img src="./images/sweater.png" alt="Sage knit sweater" />
+                <h3>Sage Knit Sweater</h3>
+                <p>$190.00</p>
+              </li>
+
+              <li class="glide__slide product-card">
+                <img src="./images/dress.png" alt="Cotton eyelet dress" />
+                <h3>Cotton Eyelet Dress</h3>
+                <p>$265.00</p>
+              </li>
+
+              <li class="glide__slide product-card">
+                <img src="./images/trousers.png" alt="Taupe trousers" />
+                <h3>Taupe Trousers</h3>
+                <p>$175.00</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="glide__arrows" data-glide-el="controls">
+            <button class="glide__arrow glide__arrow--left" data-glide-dir="<">
+              ←
+            </button>
+            <button class="glide__arrow glide__arrow--right" data-glide-dir=">">
+              →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lookbook / Lightbox -->
+      <section id="lookbook" class="lookbook" data-aos="fade-up">
+        <div class="section-heading center">
+          <p>View</p>
+          <h2>The Seasonal Lookbook</h2>
+        </div>
+
+        <div class="gallery">
+          <a
+            href="./images/lookbook 1.png"
+            data-lightbox="lookbook"
+            data-title="City Soft Style"
+          >
+            <img src="./images/lookbook 1.png" alt="Fashion lookbook 1" />
+          </a>
+
+          <a
+            href="./images/lookbook 2.png"
+            data-lightbox="lookbook"
+            data-title="Accessories Detail"
+          >
+            <img src="./images/lookbook 2.png" alt="Fashion lookbook 2" />
+          </a>
+
+          <a
+            href="./images/lookbook 3.png"
+            data-lightbox="lookbook"
+            data-title="Boutique Interior"
+          >
+            <img src="./images/lookbook 3.png" alt="Fashion lookbook 3" />
+          </a>
+
+          <a
+            href="./images/lookbook 4.png"
+            data-lightbox="lookbook"
+            data-title="Cafe Outfit"
+          >
+            <img src="./images/lookbook 4.png" alt="Fashion lookbook 4" />
+          </a>
+
+          <a
+            href="./images/lookbook 5.png"
+            data-lightbox="lookbook"
+            data-title="Fabric Detail"
+          >
+            <img src="./images/lookbook 5.png" alt="Fashion lookbook 5" />
+          </a>
+
+          <a
+            href="./images/lookbook 6.png"
+            data-lightbox="lookbook"
+            data-title="Linen Blouse"
+          >
+            <img src="./images/lookbook 6.png" alt="Fashion lookbook 6" />
+          </a>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section id="newsletter" class="newsletter" data-aos="fade-up">
+        <h2>Stay in the Loop</h2>
+        <p>
+          Be the first to explore our new collections and exclusive lookbooks.
+        </p>
+
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email address" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <h2>LUNA CLOSET</h2>
+      <p>© 2026 LUNA CLOSET. All rights reserved.</p>
+    </footer>
+
+    <!-- Glide JS -->
+    <script src="./node_modules/@glidejs/glide/dist/glide.min.js"></script>
+
+    <!-- Lightbox JS -->
+    <script src="./node_modules/lightbox2/dist/js/lightbox-plus-jquery.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="./node_modules/aos/dist/aos.js"></script>
+
+    <!-- GSAP JS -->
+    <script src="./node_modules/gsap/dist/gsap.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
